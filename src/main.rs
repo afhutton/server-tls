@@ -15,9 +15,9 @@ const MAX_LINE_BYTES: usize = 8192;
 const MAX_NAME_CHARS: usize = 16;
 const MAX_MESSAGE_CHARS: usize = 1000;
 
-// The certificate and private key files (in the project folder)
-const CERT_FILE: &str = "cert.pem";
-const KEY_FILE: &str = "key.pem";
+// The certificate and private key files (in the certs folder)
+const CERT_FILE: &str = "certs/cert.pem";
+const KEY_FILE: &str = "certs/key.pem";
 
 // An encrypted connection to one client
 type Tls = StreamOwned<ServerConnection, TcpStream>;
